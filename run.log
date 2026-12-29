@@ -1,0 +1,10 @@
+ planet  approx_semimajor_axis_AU  observed_period_years  kepler_predicted_years  absolute_relative_error_percent
+Mercury                  0.387038               0.240931                0.240785                         0.060475
+  Venus                  0.723272               0.615195                0.615110                         0.013832
+  Earth                  1.000014               0.999863                1.000021                         0.015826
+   Mars                  1.524086               1.880903                1.881543                         0.034001
+Jupiter                  5.203951              11.857632               11.871342                         0.115622
+ Saturn                  9.572329              29.423682               29.616001                         0.653617
+ Uranus                 19.164711              83.748118               83.898350                         0.179386
+Neptune                 30.180911             163.723477              165.805340                         1.271573
+{'planet_source': 'https://nssdc.gsfc.nasa.gov/planetary/factsheet/', 'kepler_loglog_slope': 1.4978081234781062, 'max_planet_relative_error_percent': 1.271572723883095, 'tests': 'PASS: Kepler scaling, parallax/magnitude, solar normalization, redshift', 'note': 'All stellar and redshift examples are synthetic/illustrative. Only planetary table is from NASA; not a real stellar catalogue.'}

@@ -1,0 +1,7 @@
+{
+  "planet_source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "kepler_loglog_slope": 1.4978081234781062,
+  "max_planet_relative_error_percent": 1.271572723883095,
+  "tests": "PASS: Kepler scaling, parallax/magnitude, solar normalization, redshift",
+  "note": "All stellar and redshift examples are synthetic/illustrative. Only planetary table is from NASA; not a real stellar catalogue."
+}
